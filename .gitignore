@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# VisionLab runtime data (settings, history, logs, exports)
+data/
+logs/
+outputs/*
+!outputs/.gitkeep
+
+# Model weights are downloaded automatically
+models/*.pt
+!models/.gitkeep
+
+# Ultralytics may create these when run from the project folder
+runs/
+*.onnx
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Packaging output
+build/
+dist/
+build_log.txt
